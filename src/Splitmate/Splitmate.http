@@ -1,0 +1,6 @@
+@Splitmate_HostAddress = http://localhost:7252
+
+GET {{Splitmate_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
